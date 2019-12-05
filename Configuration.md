@@ -1,0 +1,5 @@
+ConfigMaps
+SecurityContext
+Secrets
+ServiceAccounts
+Resource Requirements
